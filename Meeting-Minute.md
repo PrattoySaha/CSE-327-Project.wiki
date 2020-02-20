@@ -1,0 +1,1 @@
+**[Meeting Minutes 1.pdf](https://github.com/PrattoySaha/CSE-327-Project/blob/master/Meeting_Minutes_1.pdf)**
